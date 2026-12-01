@@ -1,0 +1,31 @@
+# --- Rust build output ---
+/target/
+**/*.rs.bk
+
+# --- .NET build output ---
+bin/
+obj/
+artifacts/
+TestResults/
+*.binlog
+*.user
+*.suo
+
+# --- Vendor binaries: proprietary Thorlabs SDK NuGet packages ---
+# ThorlabsCctSdk/NuGet is a local feed re-extractable from the SDK zip
+# shipped with ThorSpectra (Examples/cct_sdk_1.0.350.zip). Do not commit.
+*.nupkg
+packages/
+
+# --- Acquired / generated data ---
+*.parquet
+
+# --- IDE / editor state ---
+.idea/
+.vs/
+.vscode/
+*.swp
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
